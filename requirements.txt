@@ -1,0 +1,6 @@
+streamlit
+pandas
+google-genai
+pydantic
+python-dotenv
+google-play-scraper
