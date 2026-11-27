@@ -50,5 +50,16 @@ Stress-tested on a 12-case Q-Commerce edge-case suite (`voc_eval_sheet.csv`) cov
 * **What broke / feedback:** Initially required manual CSV uploads and hit a `503` spike during testing.
 * **Fixes shipped:** Added live Google Play App ID scraping with Q-Commerce presets, plus automatic model fallback.
 
+### Why Not Just Use ChatGPT or existing Chatbots?
+
+ChatGPT is a general-purpose text generator; this tool is a repeatable, auditable triage pipeline with privacy, schema, and citation guardrails built in.
+
+| Failure Point | Raw ChatGPT | Q-Commerce VoC Co-Pilot |
+| :--- | :--- | :--- |
+| **Hallucinated Evidence** | Invents vague counts (*"many users hate delivery"*) or paraphrases fake quotes with no verifiable source. | **Deterministic Verification:** Cross-checks every `review_id` against the input dataset in Python, blocks fabricated IDs, and surfaces a live **Citation Accuracy %**. |
+| **Data Privacy & PII** | Pasting raw review or support exports exposes customer phone numbers and emails to a third-party chat interface. | **Pre-LLM Guardrail:** Regex scrubs 10-digit phone numbers and emails in-memory *before* any text hits the API; zero data is written to disk. |
+| **Manual Friction** | Requires manual scraping, filtering out 5★ noise, prompt engineering, and reformatting every week. | **End-to-End Pipeline:** Enter any Google Play App ID → auto-fetches live reviews → filters out 4–5★ noise → outputs standardized roadmap cards in seconds. |
+| **Inconsistent Taxonomy** | Shifts category names across runs (*"Logistics"*, *"Delivery"*, *"Shipping"*), breaking week-over-week tracking. | **Strict Pydantic Schema:** Locks ownership to `Product/UX`, `Supply Chain/Ops`, or `Customer Support` on every run. |
+
 ---
 *Disclaimer: Independent portfolio project built using publicly available Google Play Store reviews. Not affiliated with or endorsed by any listed brand.*
