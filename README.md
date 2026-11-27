@@ -1,6 +1,6 @@
 # Q-Commerce Voice of Customer (VoC) 
 
-**Live Demo:** [Launch App](https://qcommerce-voc.streamlit.app/) | **AI Eval Sheet:** [View Evals](https://docs.google.com/spreadsheets/d/e/2PACX-1vSaSArF8-p9Tf15pIOinnVs_MKBuUBtB76EzVYa28FLFCFZ2McRue8GgfoIuuq3uxHYFCLjTtj4YdFp/pubhtml?gid=53405325&single=true)
+**Live Demo:** [Launch App](https://qcommerce-voc.streamlit.app/) | **AI Eval Sheet:** [View Evals](https://docs.google.com/spreadsheets/d/e/2PACX-1vSaSArF8-p9Tf15pIOinnVs_MKBuUBtB76EzVYa28FLFCFZ2McRue8GgfoIuuq3uxHYFCLjTtj4YdFp/pubhtml?gid=53405325&single=true)|**PRD:**[View PRD](https://docs.google.com/presentation/d/1d4dEBQ3Y6ArQCEBsS8xPnKM9QMWJeZQ2ppk8mmh5kF8/edit?usp=sharing)
 
 An evidence-backed AI triage engine for Quick-Commerce Product Managers. It converts live Google Play Store reviews (via App ID) or custom CSV exports into prioritized **Product/UX**, **Supply Chain/Ops**, and **Customer Support** roadmap decisions—complete with deterministic citation verification and automated PII redaction.
 
